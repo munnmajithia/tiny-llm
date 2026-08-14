@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+
+# data shards, checkpoints, run outputs (result JSON is committed; blobs are not)
+/data/
+/checkpoints/
+/runs/*.pt
+
+.idea/
+.vscode/
+.DS_Store
+
+# routine overlay (never committed)
+.meta/
+.claude/
