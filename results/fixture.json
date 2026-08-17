@@ -1,0 +1,78 @@
+{
+  "baseline_val_loss": 5.589402,
+  "config": {
+    "d_ff": 256,
+    "d_model": 128,
+    "max_seq_len": 256,
+    "n_heads": 4,
+    "n_layers": 4,
+    "n_params": 689280,
+    "norm_eps": 1e-05,
+    "rope_theta": 10000.0,
+    "vocab_size": 256
+  },
+  "curve": [
+    {
+      "lr": 0.002967,
+      "step": 50.0,
+      "train_loss": 2.130868,
+      "val_loss": 2.174568
+    },
+    {
+      "lr": 0.002588,
+      "step": 100.0,
+      "train_loss": 1.357633,
+      "val_loss": 1.447912
+    },
+    {
+      "lr": 0.0019,
+      "step": 150.0,
+      "train_loss": 0.739484,
+      "val_loss": 0.721263
+    },
+    {
+      "lr": 0.00113,
+      "step": 200.0,
+      "train_loss": 0.443336,
+      "val_loss": 0.518845
+    },
+    {
+      "lr": 0.000531,
+      "step": 250.0,
+      "train_loss": 0.390858,
+      "val_loss": 0.398561
+    },
+    {
+      "lr": 0.0003,
+      "step": 300.0,
+      "train_loss": 0.36501,
+      "val_loss": 0.364836
+    }
+  ],
+  "dtype": "float32",
+  "env": {
+    "device": "cpu",
+    "platform": "Linux-6.18.5-fc-v20-x86_64-with-glibc2.39",
+    "python": "3.12.11",
+    "torch": "2.13.0+cpu"
+  },
+  "final_val_loss": 0.364836,
+  "git_sha": "3f30222387fd71e9fd028f0e9b7d5ad745fd9f0e",
+  "name": "fixture",
+  "published": false,
+  "scope": "fixture",
+  "seed": 0,
+  "train_config": {
+    "batch_size": 16,
+    "eval_batches": 8,
+    "eval_every": 50,
+    "grad_clip": 1.0,
+    "lr": 0.003,
+    "min_lr": 0.0003,
+    "seed": 0,
+    "seq_len": 64,
+    "steps": 300,
+    "warmup_steps": 30,
+    "weight_decay": 0.01
+  }
+}
