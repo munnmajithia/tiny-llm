@@ -1,0 +1,10 @@
+{
+  "config": "fixture",
+  "params": 689280,
+  "seed": 0,
+  "steps": 300,
+  "dtype": "float32",
+  "device": "cpu",
+  "baseline_val_loss": 114.7576,
+  "final_val_loss": 2.2656
+}
